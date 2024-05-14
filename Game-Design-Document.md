@@ -35,4 +35,18 @@ Must escape first island on a boat after learning basic mechanics. Must scavenge
 ### Assets
 * 
 
+## UI
+### Main Menu
+
+### Pause Menu
+
+### Interaction UI
+
+### Player HUD
+* Health bar
+* Stamina bar
+* Mini map
+* Location tags
+
+### Map
 
