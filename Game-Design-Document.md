@@ -7,9 +7,10 @@ This is a survival game where the player begins trapped on a desert island and n
 * Base building.
 * Dynamic weather events: Storms, heatwaves, tidal waves etc.
 * Crafting: Weapons, tools etc.
-* Hunger
-* Sleep
-* Temperature effects: Freezing so need fire/shelter, overheating so dehydrate faster
+* Hunger.
+* Sleep.
+* Temperature effects: Freezing so need fire/shelter, overheating so dehydrate faster.
+* Fishing: Rod, spear.
 
 ## Tutorial level
-Must escape first island on a boat after learning basic mechanics. Must scavenge, build tools to build the boat, make a campfire
+Must escape first island on a boat after learning basic mechanics. Must scavenge, build tools to build the boat, make a basic base with campfire.
