@@ -12,5 +12,27 @@ This is a survival game where the player begins trapped on a desert island and n
 * Temperature effects: Freezing so need fire/shelter, overheating so dehydrate faster.
 * Fishing: Rod, spear.
 
-## Tutorial level
+## Tutorial Level
 Must escape first island on a boat after learning basic mechanics. Must scavenge, build tools to build the boat, make a basic base with campfire.
+
+## Controls
+### Keyboard
+*
+
+### Gamepad
+*
+
+## Art Style
+*
+
+## Audio
+### Music
+*
+
+### Movement
+*
+
+### Assets
+* 
+
+
