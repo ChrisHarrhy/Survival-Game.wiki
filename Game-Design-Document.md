@@ -50,3 +50,7 @@ Must escape first island on a boat after learning basic mechanics. Must scavenge
 
 ### Map
 
+### Objectives
+
+##### bsdjnfsd
+
